@@ -1,0 +1,34 @@
+/*
+ * Lokale Agenda 21 Stäfa — Decidim Awesome custom CSS
+ *
+ * Lilac on-dark text, only where it stays readable:
+ *   rgb(236, 231, 240)  ·  #ECE7F0
+ *
+ * 1. Hero title (“Willkommen auf der Beteiligungsplattform”)
+ * 2. The bottom band whose background is the primary colour
+ *    (Decidim .main-footer — not nav, not buttons, not mini-footer)
+ *
+ * Paste into Decidim Awesome → Custom CSS.
+ */
+
+:root {
+  --staefa-text-on-primary: rgb(236, 231, 240);
+}
+
+.hero__title {
+  color: var(--staefa-text-on-primary) !important;
+}
+
+.main-footer,
+.main-footer a,
+.main-footer p,
+.main-footer span,
+.main-footer li,
+.main-footer h1,
+.main-footer h2,
+.main-footer h3,
+.main-footer h4,
+.main-footer h5,
+.main-footer h6 {
+  color: var(--staefa-text-on-primary) !important;
+}
