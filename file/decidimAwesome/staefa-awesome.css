@@ -1,128 +1,34 @@
 /*
  * Lokale Agenda 21 Stäfa — Decidim Awesome custom CSS
  *
- * White UI text is replaced with the LA21 header lilac:
+ * Lilac on-dark text, only where it stays readable:
  *   rgb(236, 231, 240)  ·  #ECE7F0
  *
- * Paste this file into Decidim Awesome → Custom CSS,
- * or load it as an extra stylesheet.
+ * 1. Hero title (“Willkommen auf der Beteiligungsplattform”)
+ * 2. The bottom band whose background is the primary colour
+ *    (Decidim .main-footer — not nav, not buttons, not mini-footer)
+ *
+ * Paste into Decidim Awesome → Custom CSS.
  */
 
 :root {
-  --staefa-text-on-dark: rgb(236, 231, 240);
+  --staefa-text-on-primary: rgb(236, 231, 240);
 }
 
-/* -------------------------------------------------------------------------- */
-/* Hero (process / homepage banner)                                           */
-/* -------------------------------------------------------------------------- */
-
-.hero__container,
-.hero,
-.hero__title,
-.hero h1,
-.hero h2,
-.hero p,
-.hero a,
-.hero .button,
-.hero .button span,
-.hero [class*="button"] {
-  color: var(--staefa-text-on-dark) !important;
+.hero__title {
+  color: var(--staefa-text-on-primary) !important;
 }
 
-.hero svg,
-.hero .button svg,
-.hero [class*="button"] svg {
-  color: var(--staefa-text-on-dark) !important;
-  fill: var(--staefa-text-on-dark) !important;
-}
-
-/* -------------------------------------------------------------------------- */
-/* Buttons that used white labels                                             */
-/* -------------------------------------------------------------------------- */
-
-.button,
-.button span,
-.button__lg,
-.button__xl,
-.button__secondary,
-.button__secondary span,
-a.button,
-button.button {
-  color: var(--staefa-text-on-dark) !important;
-}
-
-.button svg,
-a.button svg,
-button.button svg {
-  color: var(--staefa-text-on-dark) !important;
-  fill: var(--staefa-text-on-dark) !important;
-}
-
-/* -------------------------------------------------------------------------- */
-/* Header / navigation on dark bars                                           */
-/* -------------------------------------------------------------------------- */
-
-.main-bar,
-.main-bar a,
-.main-bar .menu-bar__breadcrumb-title,
-.menu-bar,
-.menu-bar a,
-.title-bar,
-.title-bar a,
-.topbar,
-.topbar a,
-.navbar,
-.navbar a,
-.main-nav__link,
-.process-nav,
-.process-nav a,
-.process-header,
-.process-header *,
-.process-header__container,
-.process-header__title {
-  color: var(--staefa-text-on-dark) !important;
-}
-
-.main-bar svg,
-.menu-bar svg,
-.title-bar svg,
-.navbar svg,
-.process-nav svg {
-  color: var(--staefa-text-on-dark) !important;
-  fill: var(--staefa-text-on-dark) !important;
-}
-
-/* -------------------------------------------------------------------------- */
-/* Footer                                                                     */
-/* -------------------------------------------------------------------------- */
-
-.footer,
-.footer a,
-.footer p,
-.footer span,
-.mini-footer,
-.mini-footer a,
-.mini-footer p,
 .main-footer,
-.main-footer a {
-  color: var(--staefa-text-on-dark) !important;
-}
-
-/* -------------------------------------------------------------------------- */
-/* Other Decidim surfaces that ship with white type                           */
-/* -------------------------------------------------------------------------- */
-
-.card--full__image .card__title,
-.card--full__image .card__title a,
-.highlight,
-.highlight *,
-.flash.success,
-.flash.alert,
-.callout.success,
-.callout.alert,
-.announcement,
-.announcement *,
-.omnipresent-banner,
-.omnipresent-banner a {
-  color: var(--staefa-text-on-dark) !important;
+.main-footer a,
+.main-footer p,
+.main-footer span,
+.main-footer li,
+.main-footer h1,
+.main-footer h2,
+.main-footer h3,
+.main-footer h4,
+.main-footer h5,
+.main-footer h6 {
+  color: var(--staefa-text-on-primary) !important;
 }
